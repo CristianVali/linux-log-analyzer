@@ -1,0 +1,33 @@
+2026-11-27 08:00:01 web01 nginx[812]: INFO Service started
+2026-11-27 08:00:05 web01 app[1204]: INFO Listening on port 8080
+2026-11-27 08:05:12 web01 app[1204]: INFO Request GET /health completed in 12ms
+2026-11-27 08:15:40 web01 app[1204]: WARN Response time 850ms above threshold 500ms
+2026-11-27 08:42:18 db01 postgres[2210]: INFO Checkpoint complete
+2026-11-27 09:03:22 web01 app[1204]: ERROR Database connection timeout after 30s
+2026-11-27 09:03:52 web01 app[1204]: ERROR Database connection timeout after 30s
+2026-11-27 09:04:30 web01 app[1204]: WARN Retrying database connection, attempt 1
+2026-11-27 09:05:01 web01 app[1204]: ERROR Database connection timeout after 45s
+2026-11-27 09:05:40 db01 postgres[2210]: WARN Too many connections: 98 of 100 in use
+2026-11-27 09:06:10 db01 postgres[2210]: ERROR Connection refused: max_connections reached
+2026-11-27 09:06:45 db01 postgres[2210]: ERROR Connection refused: max_connections reached
+2026-11-27 09:10:03 web01 app[1204]: INFO Database connection restored
+2026-11-27 09:30:00 web01 nginx[812]: INFO Request GET / completed in 20ms
+2026-11-27 10:02:11 web01 app[1204]: WARN Response time 910ms above threshold 500ms
+2026-11-27 10:15:32 web01 app[1204]: ERROR Disk write failed: No space left on device
+2026-11-27 10:15:40 web01 app[1204]: ERROR Disk write failed: No space left on device
+2026-11-27 10:15:55 web01 app[1204]: CRITICAL Cannot write log file /var/log/app/app.log
+2026-11-27 10:16:20 web01 systemd[1]: ERROR app.service: Main process exited, code=exited, status=1
+2026-11-27 10:16:21 web01 systemd[1]: WARN app.service: Failed with result 'exit-code'
+2026-11-27 10:16:30 web01 systemd[1]: INFO app.service: Scheduled restart job
+2026-11-27 10:16:35 web01 app[1388]: ERROR Disk write failed: No space left on device
+2026-11-27 10:20:00 web01 monitor[500]: WARN Disk usage on /var is 100%
+2026-11-27 10:25:14 web01 cron[640]: INFO Log rotation completed, freed 2048MB
+2026-11-27 10:25:30 web01 systemd[1]: INFO app.service: Started successfully
+2026-11-27 10:26:02 web01 app[1502]: INFO Listening on port 8080
+2026-11-27 11:00:05 web01 app[1502]: INFO Request GET /health completed in 9ms
+2026-11-27 11:30:44 web01 app[1502]: WARN Response time 620ms above threshold 500ms
+2026-11-27 12:01:09 db01 postgres[2210]: INFO Autovacuum completed
+2026-11-27 12:45:33 web01 app[1502]: ERROR Upstream payment-api returned status 503
+2026-11-27 12:45:48 web01 app[1502]: ERROR Upstream payment-api returned status 503
+2026-11-27 12:46:02 web01 app[1502]: ERROR Upstream payment-api returned status 502
+2026-11-27 12:50:10 web01 app[1502]: INFO Upstream payment-api healthy again
